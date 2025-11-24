@@ -1,6 +1,6 @@
 <?php
 
-// Kết nối CSDL qua PDO
+// Kết nối CSDL qua PDO//
 function connectDB() {
     // Kết nối CSDL
     $host = DB_HOST;

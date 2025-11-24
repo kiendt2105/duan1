@@ -11,4 +11,4 @@ define('DB_USERNAME', 'root');
 define('DB_PASSWORD', '');
 define('DB_NAME'    , 'quanlykhachsandulich');  // Tên database
 
-define('PATH_ROOT'    , __DIR__ . '/../');
+define('PATH_ROOT'    , __DIR__ . '/../');//

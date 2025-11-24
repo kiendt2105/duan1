@@ -1,4 +1,4 @@
-<?php
+<?php //
 class HdvController {
     public function dashboard() {
         if (!isHdv()) { redirect('/login'); }
